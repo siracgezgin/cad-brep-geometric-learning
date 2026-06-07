@@ -1,0 +1,22 @@
+name: cad-ai
+channels:
+  - conda-forge
+  - pytorch
+  - pyg
+  - defaults
+dependencies:
+  - python=3.10
+  - pythonocc-core=7.7.2
+  - numpy
+  - scipy
+  - networkx
+  - matplotlib
+  - jupyter
+  - pip
+  - pip:
+    - torch
+    - torch-geometric
+    - open3d
+    - trimesh
+    - rich
+    - tqdm

@@ -1,0 +1,37 @@
+# Veri (büyük CAD veri seti repoya alınmaz; sadece README tutulur)
+data/*
+!data/README.md
+
+# Model / checkpoint / ağırlıklar
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Türetilmiş veri / index
+*.npy
+*.pkl
+*.faiss
+
+# Arşivler
+*.rar
+
+# Loglar
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Sanal ortamlar
+.venv/
+venv/
+
+# Ortam değişkenleri
+.env
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
